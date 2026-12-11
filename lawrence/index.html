@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lawrence Andy — TVL-CSS Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="os-shell">
+    <!-- Top OS Bar -->
+    <header class="os-topbar">
+      <div class="topbar-left">
+        <a href="#index" class="os-badge-link" data-nav="index" aria-label="Lawrence Portfolio Home">
+          <span class="os-badge" aria-hidden="true">&gt;_</span>
+          <span class="os-brand">LAWRENCE / PORTFOLIO</span>
+        </a>
+      </div>
+
+      <div class="topbar-path" id="topbar-path">~/landingpage</div>
+
+      <div class="topbar-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>ONLINE</span>
+      </div>
+    </header>
+
+    <!-- Main OS Body: Sidebar + Active Workspace -->
+    <div class="os-body">
+      <aside class="os-sidebar" aria-label="Directory Navigation">
+        <div class="sidebar-top">
+          <p class="sidebar-label">DIRECTORY</p>
+          <nav class="dir-nav">
+            <a href="#index" class="dir-item is-active" data-nav="index">
+              <span class="dir-num">01</span>
+              <span class="dir-route">/landingpage</span>
+            </a>
+            <a href="#about" class="dir-item" data-nav="about">
+              <span class="dir-num">02</span>
+              <span class="dir-route">/about</span>
+            </a>
+            <a href="#cv" class="dir-item" data-nav="cv">
+              <span class="dir-num">03</span>
+              <span class="dir-route">/cv</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-meta">
+          <span class="os-name">LAWRENCE OS</span>
+          <span class="os-build">BUILD 2026.01</span>
+        </div>
+      </aside>
+
+      <main class="os-workspace">
+        <!-- Live animated CLI typing background (replaces static grid) -->
+        <canvas id="cli-bg-canvas" class="cli-bg-canvas" aria-hidden="true"></canvas>
+
+        <!-- ============================================================
+             SCREEN 01 / INDEX
+        ============================================================ -->
+        <section id="index" class="os-screen is-active" data-route="~/landingpage" data-screen="SCREEN 01/03">
+          <div class="screen-inner screen-index">
+            <p class="cmd-eyebrow">&gt; BOOT SEQUENCE &nbsp;/&nbsp; PORTFOLIO INDEX</p>
+
+            <h1 class="hero-heading">
+              <span class="hero-heading-text" id="hero-heading-text" aria-label="Lawrence Andy Dr. Andaliza"></span><span class="cursor-block" aria-hidden="true"></span>
+            </h1>
+
+            <p class="hero-subtitle">
+              TVL-CSS Student &amp; Part-Time Researcher &nbsp;/&nbsp; Computer System Servicing.
+            </p>
+
+            <dl class="hero-status-grid" aria-label="Profile status">
+              <div>
+                <dt>STRAND</dt>
+                <dd>TVL-CSS</dd>
+              </div>
+              <div>
+                <dt>LOCATION</dt>
+                <dd>Bulacan, PH</dd>
+              </div>
+              <div>
+                <dt>FOCUS</dt>
+                <dd>Hardware Systems</dd>
+              </div>
+            </dl>
+
+            <div class="hardware-box" id="hardware-box">
+              <!-- Corner ticks & dashed crosshairs -->
+              <span class="hw-corner tl" aria-hidden="true"></span>
+              <span class="hw-corner tr" aria-hidden="true"></span>
+              <span class="hw-corner bl" aria-hidden="true"></span>
+              <span class="hw-corner br" aria-hidden="true"></span>
+              <span class="hw-axis-h" aria-hidden="true"></span>
+              <span class="hw-axis-v" aria-hidden="true"></span>
+
+              <span class="hw-label hw-tl">FIG 01 // HARDWARE VIEW</span>
+              <span class="hw-label hw-tr" id="crt-status">CRT-84 &middot; INTERACTIVE</span>
+
+              <canvas
+                id="retro-pc-canvas"
+                tabindex="0"
+                aria-label="Interactive 3D wireframe retro CRT-84 computer. Drag to rotate, click CRT or type keys to interact."
+              ></canvas>
+
+              <span class="hw-label hw-bl" id="view-label">VIEW: ISOMETRIC &middot; DRAG OR CLICK CRT</span>
+              <div class="hw-controls">
+                <button type="button" class="hw-chip" id="btn-run-cmd" title="Type command on CRT">RUN CMD</button>
+                <button type="button" class="hw-chip" id="btn-reset-view" title="Reset 3D camera">RESET</button>
+                <span class="hw-label-inline">WIREFRAME</span>
+              </div>
+            </div>
+
+            <div class="index-actions">
+              <div class="action-buttons">
+                <a href="#about" class="btn-cyan" data-nav="about">
+                  <span>OPEN PROFILE</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a href="#cv" class="btn-outline" data-nav="cv">
+                  <span>VIEW CV</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+              <span class="availability-note">AVAILABLE FOR SELECT PROJECTS</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 02 / ABOUT (PERSONNEL FILE)
+        ============================================================ -->
+        <section id="about" class="os-screen" data-route="~/about" data-screen="SCREEN 02/03" hidden>
+          <div class="screen-inner screen-about">
+            <p class="cmd-eyebrow">&gt; READ ~/ABOUT</p>
+            <h2 class="page-heading">Personnel file</h2>
+            <p class="page-subtitle">Personal profile and contact information.</p>
+
+            <div class="about-panels">
+              <!-- Left Portrait Card -->
+              <article class="panel-card portrait-panel">
+                <div class="panel-header">[ IMG_02 / LAWRENCE ]</div>
+                <div class="portrait-wrap">
+                  <img
+                    src="assets/portrait.svg"
+                    alt="Cool monochrome studio portrait of Lawrence"
+                    class="portrait-img"
+                  />
+                </div>
+                <div class="portrait-footer">
+                  <span>N&deg; 002</span>
+                  <span>BULACAN, PH</span>
+                </div>
+              </article>
+
+              <!-- Right Profile Card -->
+              <article class="panel-card profile-panel">
+                <div class="panel-header">PROFILE.TXT</div>
+                <div class="profile-body">
+                  <h3 class="profile-greeting">Hi, I&rsquo;m Lawrence.</h3>
+                  <p>
+                    I&rsquo;m a Senior High School student under the Technical Vocational Livelihood (TVL-CSS) strand at First City Providential College, focusing on Computer System Servicing and part-time research.
+                  </p>
+                  <p>
+                    Outside academics, I enjoy cooking, playing badminton, dancing, and watching Korean movies.
+                  </p>
+
+                  <dl class="profile-table">
+                    <div class="profile-row">
+                      <dt>ADDRESS</dt>
+                      <dd>Blk. 4 Lot. 7 Carissa 4-A Brgy. Kaypian, Masipag Street, CJSDM Bulacan</dd>
+                    </div>
+                    <div class="profile-row">
+                      <dt>STRAND</dt>
+                      <dd>Technical Vocational Livelihood (TVL-CSS) &middot; Computer System Servicing</dd>
+                    </div>
+                    <div class="profile-row">
+                      <dt>BIRTH / GENDER</dt>
+                      <dd>06-18-2008 &middot; Male</dd>
+                    </div>
+                    <div class="profile-row">
+                      <dt>PHONE</dt>
+                      <dd><a href="tel:09675217303">09675217303</a></dd>
+                    </div>
+                    <div class="profile-row">
+                      <dt>EMAIL</dt>
+                      <dd><a href="mailto:lawrenceandyy@gmail.com">lawrenceandyy@gmail.com</a></dd>
+                    </div>
+                  </dl>
+
+                  <a href="#cv" class="btn-outline" data-nav="cv">
+                    <span>VIEW CV</span>
+                    <span aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 03 / CV (CAREER ARCHIVE)
+        ============================================================ -->
+        <section id="cv" class="os-screen" data-route="~/cv" data-screen="SCREEN 03/03" hidden>
+          <div class="screen-inner screen-cv">
+            <p class="cmd-eyebrow">&gt; READ ~/CV</p>
+            <h2 class="page-heading">Curriculum Vitae</h2>
+            <p class="page-subtitle">Lawrence Andy DR. Andaliza &nbsp;/&nbsp; TVL-CSS &middot; Computer System Servicing</p>
+
+            <!-- Education & Experience Table Card -->
+            <div class="panel-card cv-table-card">
+              <div class="cv-table-head">
+                <span>YEAR / PERIOD</span>
+                <span>EDUCATION &amp; EXPERIENCE</span>
+                <span>DETAILS / STRAND</span>
+              </div>
+
+              <div class="cv-table-row">
+                <div class="cv-period">EXPERIENCE</div>
+                <div class="cv-role-col">
+                  <h3>Part-Time Researcher</h3>
+                  <p>Relevant Work Experience</p>
+                </div>
+                <div class="cv-resp">
+                  Applied communication and problem-solving skills to gather, verify, and organize research findings.
+                </div>
+              </div>
+
+              <div class="cv-table-row">
+                <div class="cv-period">IN PROGRESS (2025)</div>
+                <div class="cv-role-col">
+                  <h3>Senior High School</h3>
+                  <p>First City Providential College (2024&ndash;2025)</p>
+                </div>
+                <div class="cv-resp">
+                  Strand: Technical Vocational Livelihood (TVL-CSS) &middot; Computer System Servicing.
+                </div>
+              </div>
+
+              <div class="cv-table-row">
+                <div class="cv-period">GRADUATED 2024</div>
+                <div class="cv-role-col">
+                  <h3>Junior High School</h3>
+                  <p>First City Providential College (2022&ndash;2024) &middot; Great Abraham&rsquo;s Academy (2020&ndash;2022)</p>
+                </div>
+                <div class="cv-resp">
+                  Completed junior secondary education across Great Abraham&rsquo;s Academy and First City Providential College.
+                </div>
+              </div>
+
+              <div class="cv-table-row">
+                <div class="cv-period">GRADUATED 2019</div>
+                <div class="cv-role-col">
+                  <h3>Elementary School</h3>
+                  <p>Perpetual Help Academy</p>
+                </div>
+                <div class="cv-resp">
+                  Completed elementary education.
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills & Activities Cards -->
+            <div class="cv-bottom-grid">
+              <article class="panel-card cv-subcard">
+                <p class="subcard-label">SKILLS &amp; QUALIFICATIONS</p>
+                <ul class="expertise-chips">
+                  <li>Computer System Servicing</li>
+                  <li>Communication Skills</li>
+                  <li>Problem Solving</li>
+                </ul>
+              </article>
+
+              <article class="panel-card cv-subcard">
+                <p class="subcard-label">ACTIVITIES &amp; INTERESTS</p>
+                <ul class="expertise-chips">
+                  <li>Cooking</li>
+                  <li>Badminton</li>
+                  <li>Watching Korean Movies</li>
+                  <li>Dancing</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="cv-contact-line">
+              <span class="contact-prefix">CONTACT:</span>
+              <a href="mailto:lawrenceandyy@gmail.com">lawrenceandyy@gmail.com</a>
+              <span class="contact-sep">&middot;</span>
+              <a href="tel:09675217303">09675217303</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom OS Status Bar -->
+    <footer class="os-statusbar">
+      <span class="status-left">&copy; 2026 LAWRENCE</span>
+      <span class="status-center" id="status-message">SYSTEM READY</span>
+      <span class="status-right" id="screen-indicator">SCREEN 01/03</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

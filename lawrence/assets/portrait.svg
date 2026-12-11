@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192a45" />
+      <stop offset="55%" stop-color="#13223a" />
+      <stop offset="100%" stop-color="#0b1629" />
+    </linearGradient>
+    <radialGradient id="studio-light" cx="34%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#4e6f98" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#283e5d" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0b1629" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="coat-grad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2c415e" />
+      <stop offset="100%" stop-color="#131f33" />
+    </linearGradient>
+    <linearGradient id="face-grad" x1="25%" y1="15%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#9cb4d1" />
+      <stop offset="55%" stop-color="#607c9e" />
+      <stop offset="100%" stop-color="#2b405c" />
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#67e8e8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Slate-blue studio backdrop -->
+  <rect width="600" height="760" fill="url(#bg-grad)" />
+  <rect width="600" height="760" fill="url(#studio-light)" />
+
+  <!-- Subtle architectural framing inside portrait -->
+  <circle cx="300" cy="270" r="190" stroke="#67e8e8" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="4 8" />
+  <line x1="300" y1="24" x2="300" y2="736" stroke="#67e8e8" stroke-opacity="0.06" stroke-width="1" />
+
+  <!-- Shoulders & Structured Overcoat -->
+  <path
+    d="M84 760C94 606 146 516 232 486L300 520L368 486C454 516 506 606 516 760H84Z"
+    fill="url(#coat-grad)"
+    stroke="#67e8e8"
+    stroke-opacity="0.22"
+    stroke-width="1.2"
+  />
+  <!-- Coat Lapels -->
+  <path d="M232 486L278 650L300 622L252 478Z" fill="#1b2d47" stroke="#85a6cc" stroke-opacity="0.25" />
+  <path d="M368 486L322 650L300 622L348 478Z" fill="#16253d" stroke="#85a6cc" stroke-opacity="0.2" />
+  <!-- Turtleneck -->
+  <path d="M248 476C262 454 338 454 352 476L334 560L300 584L266 560Z" fill="#0d1729" />
+  <rect x="262" y="420" width="76" height="68" rx="18" fill="#101c30" />
+
+  <!-- Neck & Head -->
+  <path d="M266 392V456C266 474 334 474 334 456V392H266Z" fill="#4f6b8d" />
+  <path
+    d="M214 274C214 202 252 162 300 162C348 162 386 202 386 274C386 352 346 414 300 414C254 414 214 352 214 274Z"
+    fill="url(#face-grad)"
+  />
+
+  <!-- Subtle facial structure (cool studio shadow) -->
+  <path d="M300 164C346 164 384 202 384 274C384 348 346 412 300 412V164Z" fill="#1a2c47" fill-opacity="0.34" />
+  <path d="M250 264C262 258 278 258 286 263" stroke="#18273e" stroke-width="4" stroke-linecap="round" />
+  <path d="M316 263C326 258 340 258 350 264" stroke="#18273e" stroke-width="4" stroke-linecap="round" />
+  <circle cx="268" cy="276" r="5" fill="#152236" />
+  <circle cx="332" cy="276" r="5" fill="#152236" />
+  <path d="M300 274L295 322L308 326" stroke="#2d4463" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M280 356C294 362 308 362 322 355" stroke="#2d4463" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Tousled dark hair -->
+  <path
+    d="M204 278C194 214 226 140 302 138C374 136 406 206 394 278C388 232 368 198 332 192C306 208 278 214 248 202C222 216 210 242 204 278Z"
+    fill="#101b2e"
+  />
+  <path
+    d="M238 182C264 152 324 148 364 176C340 168 308 176 286 196C268 186 252 184 238 182Z"
+    fill="#243856"
+    fill-opacity="0.65"
+  />
+
+  <!-- Editorial CRT scanline overlay & corner frame ticks -->
+  <rect width="600" height="760" fill="url(#scanlines)" />
+  <path d="M20 44V20H44M556 20H580V44M20 716V740H44M556 740H580V716" stroke="#67e8e8" stroke-opacity="0.32" stroke-width="1.5" />
+</svg>
