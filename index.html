@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christine Anne Jazul — Student Leader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Editorial architectural backdrop shown when cursor is not hovering -->
+  <div class="bg-ambient" id="bg-ambient" aria-hidden="true">
+    <svg class="ambient-svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" fill="none">
+      <defs>
+        <radialGradient id="ambient-glow-a" cx="68%" cy="46%" r="48%">
+          <stop offset="0%" stop-color="#8b253d" stop-opacity="0.34" />
+          <stop offset="55%" stop-color="#5a1526" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="#390f1a" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="ambient-glow-b" cx="18%" cy="78%" r="42%">
+          <stop offset="0%" stop-color="#6e1b30" stop-opacity="0.26" />
+          <stop offset="100%" stop-color="#390f1a" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+
+      <!-- Warm ambient depth blooms -->
+      <rect width="1920" height="1080" fill="url(#ambient-glow-a)" />
+      <rect width="1920" height="1080" fill="url(#ambient-glow-b)" />
+
+      <!-- Subtle vertical architectural framing rules -->
+      <line x1="280" y1="0" x2="280" y2="1080" stroke="#f6ede8" stroke-opacity="0.038" stroke-width="1" />
+      <line x1="960" y1="0" x2="960" y2="1080" stroke="#f6ede8" stroke-opacity="0.03" stroke-width="1" stroke-dasharray="4 10" />
+      <line x1="1640" y1="0" x2="1640" y2="1080" stroke="#f6ede8" stroke-opacity="0.038" stroke-width="1" />
+
+      <!-- Orbital architectural rings & tilted ellipse -->
+      <g stroke="#f6ede8">
+        <circle cx="1310" cy="540" r="460" stroke-opacity="0.055" stroke-width="1" stroke-dasharray="3 10" />
+        <circle cx="1310" cy="540" r="345" stroke-opacity="0.065" stroke-width="1" />
+        <circle cx="1310" cy="540" r="220" stroke-opacity="0.045" stroke-width="1" />
+        <ellipse
+          cx="1310"
+          cy="540"
+          rx="540"
+          ry="185"
+          transform="rotate(-24 1310 540)"
+          stroke-opacity="0.05"
+          stroke-width="1"
+        />
+        <circle cx="240" cy="860" r="310" stroke-opacity="0.045" stroke-width="1" />
+      </g>
+
+      <!-- Delicate registration crosshairs -->
+      <g stroke="#f6ede8" stroke-opacity="0.16" stroke-width="1">
+        <path d="M274 260h12M280 254v12" />
+        <path d="M274 820h12M280 814v12" />
+        <path d="M1634 260h12M1640 254v12" />
+        <path d="M1634 820h12M1640 814v12" />
+        <path d="M1303 540h14M1310 533v14" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Lowkey ambient background sparkles -->
+  <canvas class="bg-sparkles" id="bg-sparkles" aria-hidden="true"></canvas>
+
+  <!-- Interactive 3D Three.js grid mesh responding to raycasted cursor proximity -->
+  <canvas class="bg-grid-canvas" id="bg-grid-canvas" aria-hidden="true"></canvas>
+
+  <!-- Persistent Editorial Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#index" class="nav-link is-active" data-section="index">
+          <span class="nav-num">01</span> INDEX
+        </a>
+        <a href="#about" class="nav-link" data-section="about">
+          <span class="nav-num">02</span> ABOUT
+        </a>
+        <a href="#cv" class="nav-link" data-section="cv">
+          <span class="nav-num">03</span> CV
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         01 / INDEX (HERO)
+    ============================================================ -->
+    <section id="index" class="section section-hero" data-index="01 / 03">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+
+          </p>
+
+          <h1 class="display-title hero-title">
+            Christine Anne<br />
+            <em>Jazul.</em>
+          </h1>
+
+          <p class="hero-bio">
+           I'm a freshman IT student at New Era University passionate about turning ideas into clean, functional websites and building strong programming fundamentals.
+          </p>
+
+          <dl class="hero-stats" aria-label="Profile highlights">
+            <div>
+              <dt>PROGRAM</dt>
+              <dd>INFORMATION TECHNOLOGY</dd>
+            </div>
+            <div>
+              <dt>YEAR</dt>
+              <dd>FRESHMAN</dd>
+            </div>
+
+          </dl>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn-primary">
+              <span>ABOUT ME</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#cv" class="btn-ghost">
+              <span>READ CV</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="wireframe-frame">
+            <!-- Technical corner brackets -->
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <!-- Midpoint ticks -->
+            <span class="tick tick-top" aria-hidden="true"></span>
+            <span class="tick tick-bottom" aria-hidden="true"></span>
+            <span class="tick tick-left" aria-hidden="true"></span>
+            <span class="tick tick-right" aria-hidden="true"></span>
+
+            <span class="frame-label frame-label-tl" id="figure-label">FIG. 01 — TORUS KNOT</span>
+            <canvas id="knot-canvas" aria-label="Interactive 3D wireframe figure"></canvas>
+            <div class="figure-switcher" id="figure-switcher" role="tablist" aria-label="3D wireframe figures">
+              <button type="button" class="figure-btn is-active" data-fig="0" aria-label="Figure 1: Torus Knot">01</button>
+              <button type="button" class="figure-btn" data-fig="1" aria-label="Figure 2: Cinquefoil Knot">02</button>
+              <button type="button" class="figure-btn" data-fig="2" aria-label="Figure 3: Lissajous Loop">03</button>
+              <button type="button" class="figure-btn" data-fig="3" aria-label="Figure 4: Möbius Torus">04</button>
+              <button type="button" class="figure-btn" data-fig="4" aria-label="Figure 5: Helix Coil">05</button>
+            </div>
+            <span class="frame-label frame-label-br">3D WIREFRAME</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         02 / ABOUT
+    ============================================================ -->
+    <section id="about" class="section section-about" data-index="02 / 03">
+      <div class="container about-grid">
+        <div class="about-media">
+          <figure class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/portrait.jpg"
+                alt="Editorial studio portrait of Christine Anne against a warm terracotta wall"
+                class="portrait-img"
+              />
+            </div>
+            <figcaption class="portrait-caption">
+              <span>FIG. 02 — PORTRAIT</span>
+              <span>SAN JOSE DEL MONTE, BULACAN</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">02 &mdash; ABOUT ME</p>
+
+          <h2 class="display-title section-title">
+           Driven by logic.<br />
+            <em>Built to lead.</em>
+          </h2>
+
+          <div class="about-paragraphs">
+            <p>
+              I'm Christine Anne Jazul, a freshman Information Technology student at New Era University with a strong academic background in STEM. Beyond writing code and solving mathematical problems, I thrive in leadership roles and public speaking—bringing clarity, initiative, and teamwork to every project I join. Backed by a track record of academic excellence and active service to my school and community, I am eager to keep learning, building, and contributing in productive, collaborative spaces.
+            </p>
+            <p>
+              I have consistently demonstrated strong academic performance and service to my school and community. I am motivated to grow in a productive and collaborative environment.
+            </p>
+          </div>
+
+          <dl class="meta-table">
+            <div class="meta-row">
+              <dt>BASED IN</dt>
+              <dd>San Jose del Monte, Bulacan</dd>
+            </div>
+            <div class="meta-row">
+              <dt>FOCUS</dt>
+              <dd>Aspiring IT Professional</dd>
+            </div>
+            <div class="meta-row">
+              <dt>CORE STRENGTHS</dt>
+              <dd>Coding and Mathematics</dd>
+            </div>
+          </dl>
+
+          <a href="#cv" class="inline-link">
+            <span>VIEW WORKING HISTORY</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         03 / WORKING HISTORY (CV)
+    ============================================================ -->
+    <section id="cv" class="section section-cv" data-index="03 / 03">
+      <div class="container cv-wrap">
+        <div class="cv-top">
+          <div>
+            <p class="eyebrow">03 &mdash; CURRICULUM VITAE</p>
+            <h2 class="display-title cv-title">Credentials &amp; achievements.</h2>
+          </div>
+
+          <div class="cv-contact">
+            <span class="cv-contact-label">INQUIRIES &amp; OPPORTUNITIES</span>
+            <a href="mailto:christineannejazul@gmail.com" class="cv-email">christineannejazul@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="cv-columns">
+          <!-- Left: Experience -->
+          <div class="cv-experience">
+            <h3 class="column-heading">LEADERSHIP &amp; ACTIVITIES</h3>
+
+            <div class="exp-list">
+              <article class="exp-item">
+                <div class="exp-period">2025 &mdash; PRESENT</div>
+                <div class="exp-body">
+                  <h4 class="exp-role">Student Supreme Council President</h4>
+                  <p class="exp-place">La Concepcion College, Inc.</p>
+                  <p class="exp-desc">
+                    Representing the student body and helping plan, organize, and lead school activities.
+                  </p>
+                </div>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-period">2025 &mdash; PRESENT</div>
+                <div class="exp-body">
+                  <h4 class="exp-role">SIKAD Youth Academy Member</h4>
+                  <p class="exp-place">Voluntary Achievement &middot; Community</p>
+                  <p class="exp-desc">
+                    Participating in youth programs that promote service, leadership, and personal development.
+                  </p>
+                </div>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-period">2023 &mdash; 2025</div>
+                <div class="exp-body">
+                  <h4 class="exp-role">School Leadership Roles</h4>
+                  <p class="exp-place">SSWMP Secretary &middot; TLE Club Vice President</p>
+                  <p class="exp-desc">
+                    Supported organization operations, communication, and work planning in student leadership roles.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Education & Disciplines -->
+          <aside class="cv-sidebar">
+            <div class="cv-block">
+              <h3 class="column-heading">EDUCATION</h3>
+              <div class="edu-item">
+                <h4 class="edu-degree">STEM Strand</h4>
+                <p class="edu-school">La Concepcion College, Inc.</p>
+                <p class="edu-years">Senior High School &middot; 2025 &mdash; Present</p>
+              </div>
+            </div>
+
+            <div class="cv-block">
+              <h3 class="column-heading">HONORS</h3>
+              <ul class="honors-list">
+                <li>Top 3 Overall in STEM Strand</li>
+                <li>With High Honors, Grade 11</li>
+                <li>Math Race Champion</li>
+              </ul>
+            </div>
+
+            <div class="cv-block">
+              <h3 class="column-heading column-heading--plain">SKILLS &amp; EXPERTISE</h3>
+              <ul class="tag-grid">
+                <li>Leadership</li>
+                <li>Public Speaking</li>
+                <li>English &amp; Filipino</li>
+                <li>Communication</li>
+                <li>Planning</li>
+                <li>Mathematics</li>
+              </ul>
+
+              <a href="assets/Christine-Anne-Jazul-CV.pdf" class="inline-link cv-download" download>
+                <span>DOWNLOAD FULL CV</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-left">&copy; 2026 Christine Anne</span>
+      <span class="footer-center">AVAILABLE FOR SELECT PROJECTS</span>
+      <span class="footer-right" id="section-counter">01 / 03</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="grid3d.js" defer></script>
+</body>
+</html>
